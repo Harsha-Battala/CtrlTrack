@@ -26,6 +26,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           category_id?: string | null
@@ -64,6 +65,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           category_id?: string | null
@@ -104,25 +106,26 @@ export type Database = {
         Row: {
           created_at: string
           id: string
-          plan: Json
+          plan: NonNullable<Json>
           summary: string | null
-          tool_calls: Json
+          tool_calls: NonNullable<Json>
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
-          plan?: Json
+          plan?: NonNullable<Json>
           summary?: string | null
-          tool_calls?: Json
+          tool_calls?: NonNullable<Json>
           user_id: string
         }
         Update: {
           created_at?: string
           id?: string
-          plan?: Json
+          plan?: NonNullable<Json>
           summary?: string | null
-          tool_calls?: Json
+          tool_calls?: NonNullable<Json>
           user_id?: string
         }
         Relationships: []
@@ -138,6 +141,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -168,6 +172,7 @@ export type Database = {
           log_date: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -214,6 +219,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           category_id: string
           completed?: boolean
@@ -276,6 +282,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           career_goal?: string | null
